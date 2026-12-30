@@ -5,14 +5,14 @@
         "documento": "53.786.069/0001-59",
         "estado": "MG",
         "prefeituraHabilitado": "Sim",
-        "qtdEntradaTomado": 1521,
+        "qtdEntradaTomado": 1527,
         "qtdSaidaPrestado": 657,
         "razao": "53.786.069 TAMARA DE PAULA LIMA",
         "regimeApuracao": "Regime de Competência",
         "regimeTributario": "Simples Nacional",
         "statusApuracao": "Andamento",
-        "valorEntradaTomado": 119540.77,
+        "valorEntradaTomado": 119570.67,
         "valorSaidaPrestado": 89555.24
     },
-    "_req_uuid": "37341850-045c-11f2-be28-c38da8f2aad4"
+    "_req_uuid": "bd2d9190-047d-11f2-bb82-25283c3ae1a7"
 }
