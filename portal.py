@@ -159,7 +159,7 @@ user = st.session_state.user
 with st.sidebar:
     st.title("Macro Contábil")
     st.write(f"Bem-vindo **{user['nome']}**")
-    comps = ["202601","202602","202603","202604","202605"]
+    comps = ["202601","202602","202603","202604","202605","202606","202607","202608","202609","202610","202611","202612"]
     comp = st.selectbox("Competência", comps, format_func=lambda x: comp_br(x))
     if st.button("Sair"):
         st.session_state.auth = False
