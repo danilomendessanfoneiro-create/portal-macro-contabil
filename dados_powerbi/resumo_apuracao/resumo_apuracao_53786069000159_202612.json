@@ -45,17 +45,17 @@
         "SN_PA_MERC_EXTERNO_CAIXA": 0,
         "SN_PA_MERC_EXTERNO_COMPETENCIA": 0,
         "SN_PA_MERC_INTERNO_CAIXA": 0,
-        "SN_PA_MERC_INTERNO_COMPETENCIA": 86950.84,
+        "SN_PA_MERC_INTERNO_COMPETENCIA": 87089.64,
         "SN_RBA_MERC_EXTERNO": 0,
-        "SN_RBA_MERC_INTERNO": 756254.5,
+        "SN_RBA_MERC_INTERNO": 756393.3,
         "SN_RBT12_MERC_EXTERNO": 0,
         "SN_RBT12_MERC_INTERNO": 689410.73,
         "SN_VFOLHA": 15517.09,
         "STATUS": "A",
-        "TOTAL_APURADO": 6512.26,
+        "TOTAL_APURADO": 6522.66,
         "TOTAL_BASE_CALCULO": 0,
         "TOTAL_MES_ANTERIOR": 0,
         "TOTAL_PROXIMO_MES": 0
     },
-    "_req_uuid": "bab23150-047d-11f2-9d47-95d97e4a0e47"
+    "_req_uuid": "13fe21c0-04aa-11f2-94ae-1528b9c4200f"
 }
