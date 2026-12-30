@@ -1,0 +1,71 @@
+{
+    "code": "200",
+    "result": {
+        "totais": [
+            {
+                "competencia": "07/2026",
+                "modelo": "CT-e",
+                "quantidade": 943,
+                "situacao": "Emitido",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Entrada",
+                "valorTotal": 12998.67
+            },
+            {
+                "competencia": "07/2026",
+                "modelo": "NF-e",
+                "quantidade": 9,
+                "situacao": "Emitido",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Entrada",
+                "valorTotal": 313.51
+            },
+            {
+                "competencia": "07/2026",
+                "modelo": "NF-e",
+                "quantidade": 6,
+                "situacao": "Emitido",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Entrada",
+                "valorTotal": 56929.98
+            },
+            {
+                "competencia": "07/2026",
+                "modelo": "NF-e",
+                "quantidade": 4,
+                "situacao": "Cancelado",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Saída",
+                "valorTotal": 1732.01
+            },
+            {
+                "competencia": "07/2026",
+                "modelo": "NF-e",
+                "quantidade": 927,
+                "situacao": "Emitido",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Saída",
+                "valorTotal": 59814.85
+            },
+            {
+                "competencia": "07/2026",
+                "modelo": "NFS-e Nacional",
+                "quantidade": 1,
+                "situacao": "Cancelado",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Tomado",
+                "valorTotal": 0.12
+            },
+            {
+                "competencia": "07/2026",
+                "modelo": "NFS-e Nacional",
+                "quantidade": 49,
+                "situacao": "Emitido",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Tomado",
+                "valorTotal": 7250.16
+            }
+        ]
+    },
+    "_req_uuid": "d1267440-045b-11f2-92fc-017a5ad73946"
+}

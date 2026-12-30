@@ -1,0 +1,18 @@
+{
+    "code": "200",
+    "result": {
+        "cidade": "VARGINHA (MG)",
+        "documento": "41.720.584/0001-57",
+        "estado": "MG",
+        "prefeituraHabilitado": "Sim",
+        "qtdEntradaTomado": 28,
+        "qtdSaidaPrestado": 0,
+        "razao": "HAMILTON ADRIANO QUINTINO 04805532629",
+        "regimeApuracao": "Regime de Competência",
+        "regimeTributario": "Simples Nacional",
+        "statusApuracao": "Finalizado",
+        "valorEntradaTomado": 19669.23,
+        "valorSaidaPrestado": 0
+    },
+    "_req_uuid": "ab1b92c0-045c-11f2-a825-df312ceddc42"
+}

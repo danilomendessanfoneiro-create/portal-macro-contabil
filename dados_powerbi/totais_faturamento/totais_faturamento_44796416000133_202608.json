@@ -1,0 +1,26 @@
+{
+    "code": "200",
+    "result": {
+        "totais": [
+            {
+                "competencia": "08/2026",
+                "modelo": "NFS-e Nacional",
+                "quantidade": 1,
+                "situacao": "Cancelado",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "valorTotal": 1000
+            },
+            {
+                "competencia": "08/2026",
+                "modelo": "NFS-e Nacional",
+                "quantidade": 3,
+                "situacao": "Emitido",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "valorTotal": 3296.03
+            }
+        ]
+    },
+    "_req_uuid": "6e553680-045b-11f2-a52c-f9bc535d6d3b"
+}

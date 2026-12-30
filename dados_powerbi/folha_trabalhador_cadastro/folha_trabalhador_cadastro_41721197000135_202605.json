@@ -10,7 +10,7 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2023-08-01T08:15:58",
+                                "admissao": "2023-08-01T11:31:19",
                                 "cargo": "ADMINISTRADOR",
                                 "categoria": 723,
                                 "jornada": "",
@@ -22,7 +22,12 @@
                         }
                     ],
                     "cpf": "092.366.466-11",
-                    "dataNascimento": "1987-03-10T08:15:58",
+                    "dataNascimento": "1987-03-10T11:31:19",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "EDIR SABINO DOS REIS",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -30,5 +35,5 @@
             }
         ]
     },
-    "_req_uuid": "e8c1da10-6ef4-11f1-a90b-0f105fb971d0"
+    "_req_uuid": "ad98f960-045d-11f2-9429-fd5d24b88e37"
 }

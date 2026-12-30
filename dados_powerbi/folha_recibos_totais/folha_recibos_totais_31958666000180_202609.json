@@ -1,0 +1,68 @@
+{
+    "code": "200",
+    "result": {
+        "recibos": [
+            {
+                "baseFGTS": 0,
+                "baseINSS": 1621,
+                "baseINSSPatronal": 1621,
+                "baseIRPF": 1621,
+                "cpf": "092.097.146-60",
+                "dataPagamento": "30/09/2026",
+                "INSSSegurado": 178.31,
+                "matricula": "1",
+                "multiploVinculo": "Não",
+                "nome": "GILSON DA SILVA",
+                "tipoRecibo": "Pró-laborista",
+                "totalDescontos": 178.31,
+                "totalInformativos": 0,
+                "totalLiquido": 1442.69,
+                "totalProventos": 1621,
+                "valorFGTS": 0,
+                "valorIRPF": 0
+            },
+            {
+                "baseFGTS": 1776.67,
+                "baseINSS": 1776.67,
+                "baseINSSPatronal": 1776.67,
+                "baseIRPF": 1776.67,
+                "cpf": "085.423.596-58",
+                "dataPagamento": "28/09/2026",
+                "INSSSegurado": 133.25,
+                "matricula": "13",
+                "multiploVinculo": "Não",
+                "nome": "THIAGO HENRIQUE TRISTAO",
+                "tipoRecibo": "Desligamento",
+                "totalDescontos": 653.25,
+                "totalInformativos": 94.65,
+                "totalLiquido": 2510.09,
+                "totalProventos": 3163.34,
+                "valorFGTS": 142.13,
+                "valorIRPF": 0
+            },
+            {
+                "baseFGTS": 2400,
+                "baseINSS": 2400,
+                "baseINSSPatronal": 2400,
+                "baseIRPF": 2400,
+                "cpf": "038.616.416-90",
+                "dataPagamento": "30/09/2026",
+                "INSSSegurado": 191.68,
+                "matricula": "15",
+                "multiploVinculo": "Não",
+                "nome": "JURENY APARECIDO DA SILVA",
+                "tipoRecibo": "Mensalista e Horista",
+                "totalDescontos": 191.68,
+                "totalInformativos": 0,
+                "totalLiquido": 2208.32,
+                "totalProventos": 2400,
+                "valorFGTS": 192,
+                "valorIRPF": 0
+            }
+        ],
+        "status": "Fechado",
+        "tipoFolha": "Mensal",
+        "valorTotal": 6998.47
+    },
+    "_req_uuid": "c6a6da80-045d-11f2-ba1b-09998943266c"
+}

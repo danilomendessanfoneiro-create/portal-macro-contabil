@@ -1,0 +1,18 @@
+{
+    "code": "200",
+    "result": {
+        "cidade": "VARGINHA (MG)",
+        "documento": "44.796.416/0001-33",
+        "estado": "MG",
+        "prefeituraHabilitado": "Sim",
+        "qtdEntradaTomado": 0,
+        "qtdSaidaPrestado": 2,
+        "razao": "44.796.416 DANILO MENDES",
+        "regimeApuracao": "Regime de Competência",
+        "regimeTributario": "MEI",
+        "statusApuracao": "Pendente",
+        "valorEntradaTomado": 0,
+        "valorSaidaPrestado": 3200
+    },
+    "_req_uuid": "72418be0-045b-11f2-a619-6141bcbf0b04"
+}

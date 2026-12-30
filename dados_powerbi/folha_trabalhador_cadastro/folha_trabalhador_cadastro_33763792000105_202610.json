@@ -1,0 +1,39 @@
+{
+    "code": "200",
+    "result": {
+        "folha": [
+            {
+                "codigoFolha": "1"
+            },
+            {
+                "colaborador": {
+                    "contratos": [
+                        {
+                            "contrato": {
+                                "admissao": "2026-03-01T11:31:07",
+                                "cargo": "DIRETOR",
+                                "categoria": 722,
+                                "jornada": "",
+                                "localDeTrabalho": "Geral (Estabelecimento interno)",
+                                "matricula": "1",
+                                "rescisao": null,
+                                "situacaoDoTrabalhador": "Ativo"
+                            }
+                        }
+                    ],
+                    "cpf": "116.982.776-44",
+                    "dataNascimento": "1992-02-28T11:31:07",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
+                    "nomeCompleto": "ANNE CAROLINE DE LIMA CLAUDIANO NERY",
+                    "pis": "           ",
+                    "sexo": "Feminino"
+                }
+            }
+        ]
+    },
+    "_req_uuid": "a630eac0-045d-11f2-bbb1-89e3c6a68283"
+}

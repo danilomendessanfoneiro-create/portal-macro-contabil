@@ -5,14 +5,14 @@
         "documento": "22.834.381/0001-47",
         "estado": "MG",
         "prefeituraHabilitado": "Sim",
-        "qtdEntradaTomado": 5,
+        "qtdEntradaTomado": 7,
         "qtdSaidaPrestado": 0,
         "razao": "SOLUTION DO BRASIL DISTRIBUIDORA LTDA",
         "regimeApuracao": "Regime de Competência",
         "regimeTributario": "Regime Normal - Lucro Presumido",
         "statusApuracao": "Andamento",
-        "valorEntradaTomado": 503.7,
+        "valorEntradaTomado": 2113.79,
         "valorSaidaPrestado": 0
     },
-    "_req_uuid": "b9f14b30-6ef4-11f1-90da-3fa1866d5995"
+    "_req_uuid": "fb643f20-045c-11f2-9278-3927cf44a1c5"
 }

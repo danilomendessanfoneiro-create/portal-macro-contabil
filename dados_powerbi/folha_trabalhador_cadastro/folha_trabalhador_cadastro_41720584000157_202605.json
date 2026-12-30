@@ -10,7 +10,7 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2026-01-01T08:16:26",
+                                "admissao": "2026-01-01T11:32:15",
                                 "cargo": "ADMINISTRADOR",
                                 "categoria": 722,
                                 "jornada": "",
@@ -22,7 +22,12 @@
                         }
                     ],
                     "cpf": "048.055.326-29",
-                    "dataNascimento": "1979-03-01T08:16:26",
+                    "dataNascimento": "1979-03-01T11:32:15",
+                    "filiacao1": "Clarice Pereira Quintino",
+                    "filiacao1vinculo": "2",
+                    "filiacao2": "Natal Quintino",
+                    "filiacao2vinculo": "1",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "HAMILTON ADRIANO QUINTINO",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -30,5 +35,5 @@
             }
         ]
     },
-    "_req_uuid": "f9a8f070-6ef4-11f1-83a3-0bc1cfb1be6b"
+    "_req_uuid": "cf28e4a0-045d-11f2-a2d1-fb074de8968f"
 }

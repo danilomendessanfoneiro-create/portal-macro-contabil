@@ -1,0 +1,39 @@
+{
+    "code": "200",
+    "result": {
+        "folha": [
+            {
+                "codigoFolha": "1"
+            },
+            {
+                "colaborador": {
+                    "contratos": [
+                        {
+                            "contrato": {
+                                "admissao": "2023-08-01T11:31:41",
+                                "cargo": "ADMINISTRADOR",
+                                "categoria": 723,
+                                "jornada": "",
+                                "localDeTrabalho": "Geral (Estabelecimento interno)",
+                                "matricula": "1",
+                                "rescisao": null,
+                                "situacaoDoTrabalhador": "Ativo"
+                            }
+                        }
+                    ],
+                    "cpf": "092.366.466-11",
+                    "dataNascimento": "1987-03-10T11:31:41",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
+                    "nomeCompleto": "EDIR SABINO DOS REIS",
+                    "pis": "           ",
+                    "sexo": "Masculino"
+                }
+            }
+        ]
+    },
+    "_req_uuid": "baa3e700-045d-11f2-a1cb-d3d0b2cc019f"
+}

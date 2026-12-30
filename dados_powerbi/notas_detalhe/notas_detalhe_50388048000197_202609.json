@@ -1,0 +1,278 @@
+{
+    "code": "200",
+    "result": {
+        "documentos": [
+            {
+                "alerta": false,
+                "alterado": false,
+                "chaveAcesso": "",
+                "cidadeIncidencia": "VARGINHA (MG)",
+                "cidadePrestacao": "VARGINHA (MG)",
+                "codigoModelo": "NN",
+                "competencia": "09/2026",
+                "dataEmissao": "02/09/2026",
+                "dataEscrituracao": "17/09/2026",
+                "dataRecebimento": "  /  /    ",
+                "documentoClienteFornecedor": "02.039.540/0003-76",
+                "erro": false,
+                "finalidade": "",
+                "idNf": 2432234334,
+                "impostosApurados": [
+                    {
+                        "imposto": "COFINS",
+                        "valor": 0.81
+                    },
+                    {
+                        "imposto": "CSLL",
+                        "valor": 1.3013
+                    },
+                    {
+                        "imposto": "IRPJ",
+                        "valor": 1.3013
+                    },
+                    {
+                        "imposto": "ISS",
+                        "valor": 0.54
+                    },
+                    {
+                        "imposto": "PIS",
+                        "valor": 0.17
+                    }
+                ],
+                "informacoesAdicionais": "",
+                "itens": [
+                    {
+                        "codigoServico": "10.09",
+                        "cofinsAliquota": 0,
+                        "cofinsRetencao": false,
+                        "cofinsValor": 0,
+                        "csllAliquota": 0,
+                        "csllRetencao": false,
+                        "csllValor": 0,
+                        "descricaoServico": "Pagamento comissao mes Agosto",
+                        "inssAliquota": 0,
+                        "inssRetencao": false,
+                        "inssValor": 0,
+                        "irrfAliquota": 0,
+                        "irrfRetencao": false,
+                        "irrfValor": 0,
+                        "issAliquota": 2,
+                        "issRetencao": false,
+                        "issValor": 0.54,
+                        "nomeServico": "Representação de qualquer natureza",
+                        "pisAliquota": 0,
+                        "pisRetencao": false,
+                        "pisValor": 0,
+                        "valorItem": 27.11
+                    }
+                ],
+                "modalidade": "",
+                "modelo": "NFS-e Nacional",
+                "municipioDestino": "(  )",
+                "municipioOrigem": "(  )",
+                "numero": "98",
+                "origem": "Portal NFS-e Nacional (auto)",
+                "razaoSocialClienteFornecedor": "CARDAO COMERCIO E IMPORTACAO LTDA",
+                "serie": "",
+                "situacaoApuracao": "Documento Apurado",
+                "situacaoDocumento": "Emitido",
+                "tipoDetalhamento": "SERV",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "tipoPagamento": "",
+                "ufDestino": "MG",
+                "valorAcrescimo": 0,
+                "valorDesconto": 0,
+                "valorFCPST": 0,
+                "valorFrete": 0,
+                "valorICMSDesonerado": 0,
+                "valorIPI": 0,
+                "valorOutrasDespesas": 0,
+                "valorSeguro": 0,
+                "valorST": 0,
+                "valorTotal": 27.11
+            },
+            {
+                "alerta": false,
+                "alterado": false,
+                "chaveAcesso": "",
+                "cidadeIncidencia": "VARGINHA (MG)",
+                "cidadePrestacao": "VARGINHA (MG)",
+                "codigoModelo": "NN",
+                "competencia": "09/2026",
+                "dataEmissao": "07/09/2026",
+                "dataEscrituracao": "17/09/2026",
+                "dataRecebimento": "  /  /    ",
+                "documentoClienteFornecedor": "76.635.689/0001-92",
+                "erro": false,
+                "finalidade": "",
+                "idNf": 2432234340,
+                "impostosApurados": [
+                    {
+                        "imposto": "COFINS",
+                        "valor": 130.76
+                    },
+                    {
+                        "imposto": "CSLL",
+                        "valor": 209.219
+                    },
+                    {
+                        "imposto": "IRPJ",
+                        "valor": 209.219
+                    },
+                    {
+                        "imposto": "ISS",
+                        "valor": 87.17
+                    },
+                    {
+                        "imposto": "PIS",
+                        "valor": 28.33
+                    }
+                ],
+                "informacoesAdicionais": "",
+                "itens": [
+                    {
+                        "codigoServico": "10.09",
+                        "cofinsAliquota": 0,
+                        "cofinsRetencao": false,
+                        "cofinsValor": 0,
+                        "csllAliquota": 0,
+                        "csllRetencao": false,
+                        "csllValor": 0,
+                        "descricaoServico": "Pagamento comissao mes Setembro",
+                        "inssAliquota": 0,
+                        "inssRetencao": false,
+                        "inssValor": 0,
+                        "irrfAliquota": 0,
+                        "irrfRetencao": false,
+                        "irrfValor": 0,
+                        "issAliquota": 2,
+                        "issRetencao": false,
+                        "issValor": 87.17,
+                        "nomeServico": "Representação de qualquer natureza",
+                        "pisAliquota": 0,
+                        "pisRetencao": false,
+                        "pisValor": 0,
+                        "valorItem": 4358.73
+                    }
+                ],
+                "modalidade": "",
+                "modelo": "NFS-e Nacional",
+                "municipioDestino": "(  )",
+                "municipioOrigem": "(  )",
+                "numero": "99",
+                "origem": "Portal NFS-e Nacional (auto)",
+                "razaoSocialClienteFornecedor": "OVD Importadora e Distribuidora",
+                "serie": "",
+                "situacaoApuracao": "Documento Apurado",
+                "situacaoDocumento": "Emitido",
+                "tipoDetalhamento": "SERV",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "tipoPagamento": "",
+                "ufDestino": "PR",
+                "valorAcrescimo": 0,
+                "valorDesconto": 0,
+                "valorFCPST": 0,
+                "valorFrete": 0,
+                "valorICMSDesonerado": 0,
+                "valorIPI": 0,
+                "valorOutrasDespesas": 0,
+                "valorSeguro": 0,
+                "valorST": 0,
+                "valorTotal": 4358.73
+            },
+            {
+                "alerta": false,
+                "alterado": false,
+                "chaveAcesso": "",
+                "cidadeIncidencia": "VARGINHA (MG)",
+                "cidadePrestacao": "VARGINHA (MG)",
+                "codigoModelo": "NN",
+                "competencia": "09/2026",
+                "dataEmissao": "29/09/2026",
+                "dataEscrituracao": "01/10/2026",
+                "dataRecebimento": "  /  /    ",
+                "documentoClienteFornecedor": "02.039.540/0003-76",
+                "erro": false,
+                "finalidade": "",
+                "idNf": 2435957533,
+                "impostosApurados": [
+                    {
+                        "imposto": "COFINS",
+                        "valor": 11.38
+                    },
+                    {
+                        "imposto": "CSLL",
+                        "valor": 18.2146
+                    },
+                    {
+                        "imposto": "IRPJ",
+                        "valor": 18.2146
+                    },
+                    {
+                        "imposto": "ISS",
+                        "valor": 7.59
+                    },
+                    {
+                        "imposto": "PIS",
+                        "valor": 2.46
+                    }
+                ],
+                "informacoesAdicionais": "",
+                "itens": [
+                    {
+                        "codigoServico": "10.09",
+                        "cofinsAliquota": 0,
+                        "cofinsRetencao": false,
+                        "cofinsValor": 0,
+                        "csllAliquota": 0,
+                        "csllRetencao": false,
+                        "csllValor": 0,
+                        "descricaoServico": "Pagamento comissao mes Agosto",
+                        "inssAliquota": 0,
+                        "inssRetencao": false,
+                        "inssValor": 0,
+                        "irrfAliquota": 0,
+                        "irrfRetencao": false,
+                        "irrfValor": 0,
+                        "issAliquota": 2,
+                        "issRetencao": false,
+                        "issValor": 7.59,
+                        "nomeServico": "Representação de qualquer natureza",
+                        "pisAliquota": 0,
+                        "pisRetencao": false,
+                        "pisValor": 0,
+                        "valorItem": 379.47
+                    }
+                ],
+                "modalidade": "",
+                "modelo": "NFS-e Nacional",
+                "municipioDestino": "(  )",
+                "municipioOrigem": "(  )",
+                "numero": "100",
+                "origem": "Portal NFS-e Nacional (auto)",
+                "razaoSocialClienteFornecedor": "CARDAO COMERCIO E IMPORTACAO LTDA",
+                "serie": "",
+                "situacaoApuracao": "Documento Apurado",
+                "situacaoDocumento": "Emitido",
+                "tipoDetalhamento": "SERV",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "tipoPagamento": "",
+                "ufDestino": "MG",
+                "valorAcrescimo": 0,
+                "valorDesconto": 0,
+                "valorFCPST": 0,
+                "valorFrete": 0,
+                "valorICMSDesonerado": 0,
+                "valorIPI": 0,
+                "valorOutrasDespesas": 0,
+                "valorSeguro": 0,
+                "valorST": 0,
+                "valorTotal": 379.47
+            }
+        ]
+    },
+    "_req_uuid": "1c8c8ef0-045d-11f2-92fc-017a5ad73946"
+}

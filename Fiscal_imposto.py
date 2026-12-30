@@ -7,7 +7,7 @@ import os
 PASTA_RAIZ = r"C:\oneflow_bi\dados_powerbi"
 ARQUIVO_TOKEN = r"C:\oneflow_bi\token_usuario.json"
 
-PERIODOS = ["202604", "202612"]
+PERIODOS = ["202604","202605","202606","202607","202608","202609","202610","202611", "202612"]
 
 ENDPOINTS = {
     "notas_detalhe": "/oneflow/empresa/fiscal/documentos/listar",

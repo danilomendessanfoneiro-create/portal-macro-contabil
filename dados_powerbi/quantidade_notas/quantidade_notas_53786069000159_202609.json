@@ -1,0 +1,18 @@
+{
+    "code": "200",
+    "result": {
+        "cidade": "VARGINHA (MG)",
+        "documento": "53.786.069/0001-59",
+        "estado": "MG",
+        "prefeituraHabilitado": "Sim",
+        "qtdEntradaTomado": 982,
+        "qtdSaidaPrestado": 953,
+        "razao": "53.786.069 TAMARA DE PAULA LIMA",
+        "regimeApuracao": "Regime de Competência",
+        "regimeTributario": "Simples Nacional",
+        "statusApuracao": "Finalizado",
+        "valorEntradaTomado": 36110.91,
+        "valorSaidaPrestado": 69387.96
+    },
+    "_req_uuid": "f97fe430-045b-11f2-b6f8-f579434a56cc"
+}

@@ -10,7 +10,7 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2025-08-01T08:15:15",
+                                "admissao": "2025-08-01T11:28:48",
                                 "cargo": "MESTRE DE OBRAS",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
@@ -22,7 +22,12 @@
                         }
                     ],
                     "cpf": "059.476.326-67",
-                    "dataNascimento": "1981-12-13T08:15:15",
+                    "dataNascimento": "1981-12-13T11:28:48",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "SIDNEI DA SILVA FERREIRA",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -30,5 +35,5 @@
             }
         ]
     },
-    "_req_uuid": "cf17b8f0-6ef4-11f1-bc43-db68b97d6854"
+    "_req_uuid": "5364a0c0-045d-11f2-ba1b-cfe8415fd07f"
 }

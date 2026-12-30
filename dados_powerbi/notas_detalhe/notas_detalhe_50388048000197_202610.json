@@ -1,0 +1,188 @@
+{
+    "code": "200",
+    "result": {
+        "documentos": [
+            {
+                "alerta": true,
+                "alterado": false,
+                "chaveAcesso": "",
+                "cidadeIncidencia": "VARGINHA (MG)",
+                "cidadePrestacao": "VARGINHA (MG)",
+                "codigoModelo": "NN",
+                "competencia": "10/2026",
+                "dataEmissao": "14/10/2026",
+                "dataEscrituracao": "14/10/2026",
+                "dataRecebimento": "  /  /    ",
+                "documentoClienteFornecedor": "76.635.689/0001-92",
+                "erro": false,
+                "finalidade": "",
+                "idNf": 2442647847,
+                "impostosApurados": [
+                    {
+                        "imposto": "COFINS",
+                        "valor": 111.64
+                    },
+                    {
+                        "imposto": "CSLL",
+                        "valor": 178.6315
+                    },
+                    {
+                        "imposto": "IRPJ",
+                        "valor": 178.6315
+                    },
+                    {
+                        "imposto": "ISS",
+                        "valor": 74.43
+                    },
+                    {
+                        "imposto": "PIS",
+                        "valor": 24.18
+                    }
+                ],
+                "informacoesAdicionais": "",
+                "itens": [
+                    {
+                        "codigoServico": "10.09",
+                        "cofinsAliquota": 0,
+                        "cofinsRetencao": false,
+                        "cofinsValor": 0,
+                        "csllAliquota": 0,
+                        "csllRetencao": false,
+                        "csllValor": 0,
+                        "descricaoServico": "Representacao Comercial",
+                        "inssAliquota": 0,
+                        "inssRetencao": false,
+                        "inssValor": 0,
+                        "irrfAliquota": 0,
+                        "irrfRetencao": false,
+                        "irrfValor": 0,
+                        "issAliquota": 2,
+                        "issRetencao": false,
+                        "issValor": 74.43,
+                        "nomeServico": "Representação de qualquer natureza",
+                        "pisAliquota": 0,
+                        "pisRetencao": false,
+                        "pisValor": 0,
+                        "valorItem": 3721.49
+                    }
+                ],
+                "modalidade": "",
+                "modelo": "NFS-e Nacional",
+                "municipioDestino": "(  )",
+                "municipioOrigem": "(  )",
+                "numero": "104",
+                "origem": "Portal NFS-e Nacional (auto)",
+                "razaoSocialClienteFornecedor": "OVD Importadora e Distribuidora",
+                "serie": "",
+                "situacaoApuracao": "Documento Apurado",
+                "situacaoDocumento": "Emitido",
+                "tipoDetalhamento": "SERV",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "tipoPagamento": "",
+                "ufDestino": "PR",
+                "valorAcrescimo": 0,
+                "valorDesconto": 0,
+                "valorFCPST": 0,
+                "valorFrete": 0,
+                "valorICMSDesonerado": 0,
+                "valorIPI": 0,
+                "valorOutrasDespesas": 0,
+                "valorSeguro": 0,
+                "valorST": 0,
+                "valorTotal": 3721.49
+            },
+            {
+                "alerta": true,
+                "alterado": false,
+                "chaveAcesso": "",
+                "cidadeIncidencia": "VARGINHA (MG)",
+                "cidadePrestacao": "VARGINHA (MG)",
+                "codigoModelo": "NN",
+                "competencia": "10/2026",
+                "dataEmissao": "29/10/2026",
+                "dataEscrituracao": "29/10/2026",
+                "dataRecebimento": "  /  /    ",
+                "documentoClienteFornecedor": "76.635.689/0001-92",
+                "erro": false,
+                "finalidade": "",
+                "idNf": 2451315722,
+                "impostosApurados": [
+                    {
+                        "imposto": "COFINS",
+                        "valor": 4.34
+                    },
+                    {
+                        "imposto": "CSLL",
+                        "valor": 6.9566
+                    },
+                    {
+                        "imposto": "IRPJ",
+                        "valor": 6.9566
+                    },
+                    {
+                        "imposto": "ISS",
+                        "valor": 2.9
+                    },
+                    {
+                        "imposto": "PIS",
+                        "valor": 0.94
+                    }
+                ],
+                "informacoesAdicionais": "",
+                "itens": [
+                    {
+                        "codigoServico": "10.09",
+                        "cofinsAliquota": 0,
+                        "cofinsRetencao": false,
+                        "cofinsValor": 0,
+                        "csllAliquota": 0,
+                        "csllRetencao": false,
+                        "csllValor": 0,
+                        "descricaoServico": "Representacao Comercial",
+                        "inssAliquota": 0,
+                        "inssRetencao": false,
+                        "inssValor": 0,
+                        "irrfAliquota": 0,
+                        "irrfRetencao": false,
+                        "irrfValor": 0,
+                        "issAliquota": 2,
+                        "issRetencao": false,
+                        "issValor": 2.9,
+                        "nomeServico": "Representação de qualquer natureza",
+                        "pisAliquota": 0,
+                        "pisRetencao": false,
+                        "pisValor": 0,
+                        "valorItem": 144.93
+                    }
+                ],
+                "modalidade": "",
+                "modelo": "NFS-e Nacional",
+                "municipioDestino": "(  )",
+                "municipioOrigem": "(  )",
+                "numero": "106",
+                "origem": "Portal NFS-e Nacional (auto)",
+                "razaoSocialClienteFornecedor": "OVD Importadora e Distribuidora",
+                "serie": "",
+                "situacaoApuracao": "Documento Apurado",
+                "situacaoDocumento": "Emitido",
+                "tipoDetalhamento": "SERV",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "tipoPagamento": "",
+                "ufDestino": "PR",
+                "valorAcrescimo": 0,
+                "valorDesconto": 0,
+                "valorFCPST": 0,
+                "valorFrete": 0,
+                "valorICMSDesonerado": 0,
+                "valorIPI": 0,
+                "valorOutrasDespesas": 0,
+                "valorSeguro": 0,
+                "valorST": 0,
+                "valorTotal": 144.93
+            }
+        ]
+    },
+    "_req_uuid": "1e6ee380-045d-11f2-a52c-f9bc535d6d3b"
+}

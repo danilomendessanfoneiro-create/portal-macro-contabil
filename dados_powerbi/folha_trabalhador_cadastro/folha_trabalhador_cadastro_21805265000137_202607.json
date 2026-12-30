@@ -1,0 +1,39 @@
+{
+    "code": "200",
+    "result": {
+        "folha": [
+            {
+                "codigoFolha": "1"
+            },
+            {
+                "colaborador": {
+                    "contratos": [
+                        {
+                            "contrato": {
+                                "admissao": "2026-06-01T11:32:50",
+                                "cargo": "DIRETOR",
+                                "categoria": 722,
+                                "jornada": "",
+                                "localDeTrabalho": "Geral (Estabelecimento interno)",
+                                "matricula": "1",
+                                "rescisao": null,
+                                "situacaoDoTrabalhador": "Ativo"
+                            }
+                        }
+                    ],
+                    "cpf": "105.722.886-97",
+                    "dataNascimento": "1991-12-26T11:32:50",
+                    "filiacao1": "Paulo Celso de Souza",
+                    "filiacao1vinculo": "1",
+                    "filiacao2": "Rosângela Aparecida Eugenio de Souza",
+                    "filiacao2vinculo": "2",
+                    "multiplosVinculos": {},
+                    "nomeCompleto": "PAULA EUGENIO DE SOUZA",
+                    "pis": "           ",
+                    "sexo": "Feminino"
+                }
+            }
+        ]
+    },
+    "_req_uuid": "e41be650-045d-11f2-8b93-afb7a971c33b"
+}

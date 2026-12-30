@@ -1,0 +1,26 @@
+{
+    "code": "200",
+    "result": {
+        "totais": [
+            {
+                "competencia": "08/2026",
+                "modelo": "NF-e",
+                "quantidade": 40,
+                "situacao": "Emitido",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Entrada",
+                "valorTotal": 21230.73
+            },
+            {
+                "competencia": "08/2026",
+                "modelo": "NFS-e Nacional",
+                "quantidade": 9,
+                "situacao": "Emitido",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Tomado",
+                "valorTotal": 88.27
+            }
+        ]
+    },
+    "_req_uuid": "849cf2c0-045b-11f2-9baa-173309a41bb3"
+}

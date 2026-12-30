@@ -1,0 +1,14 @@
+{
+    "code": "200",
+    "result": {
+        "statusDaFolha": {
+            "competencia": "202611",
+            "status": "Fechada",
+            "statusData": "02/12/2026",
+            "statusHora": "08:32:45",
+            "tipoFolha": "Mensal",
+            "usuario": "Danilo Mendes"
+        }
+    },
+    "_req_uuid": "b9c323f0-045d-11f2-ac40-73c2cb28c9b6"
+}

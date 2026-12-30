@@ -1,0 +1,30 @@
+{
+    "code": "200",
+    "result": {
+        "recibos": [
+            {
+                "baseFGTS": 2246.43,
+                "baseINSS": 571.74,
+                "baseINSSPatronal": 571.74,
+                "baseIRPF": 571.74,
+                "cpf": "114.003.986-57",
+                "dataPagamento": "17/07/2026",
+                "INSSSegurado": 42.87,
+                "matricula": "2",
+                "multiploVinculo": "Não",
+                "nome": "DAYANA CRISTINA MENDES",
+                "tipoRecibo": "Desligamento",
+                "totalDescontos": 42.87,
+                "totalInformativos": 13.83,
+                "totalLiquido": 2389.64,
+                "totalProventos": 2432.51,
+                "valorFGTS": 179.71,
+                "valorIRPF": 0
+            }
+        ],
+        "status": "Aberto",
+        "tipoFolha": "Mensal",
+        "valorTotal": 2629.37
+    },
+    "_req_uuid": "5aacf260-045d-11f2-9d47-95d97e4a0e47"
+}

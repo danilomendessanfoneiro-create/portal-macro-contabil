@@ -10,7 +10,7 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2019-12-01T08:16:12",
+                                "admissao": "2019-12-01T11:31:47",
                                 "cargo": "DIRETOR",
                                 "categoria": 722,
                                 "jornada": "",
@@ -22,7 +22,12 @@
                         }
                     ],
                     "cpf": "092.097.146-60",
-                    "dataNascimento": "1989-09-20T08:16:12",
+                    "dataNascimento": "1989-09-20T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "GILSON DA SILVA",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -33,19 +38,24 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2025-08-16T08:16:12",
+                                "admissao": "2025-08-16T11:31:47",
                                 "cargo": "PEDREIRO",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
                                 "localDeTrabalho": "Geral (Estabelecimento interno)",
                                 "matricula": "10",
-                                "rescisao": "2026-02-27T08:16:12",
+                                "rescisao": "2026-02-27T11:31:47",
                                 "situacaoDoTrabalhador": "Desligado"
                             }
                         }
                     ],
                     "cpf": "948.297.306-25",
-                    "dataNascimento": "1972-12-12T08:16:12",
+                    "dataNascimento": "1972-12-12T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "MARCOS ROSENDO",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -56,19 +66,24 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2025-08-22T08:16:12",
+                                "admissao": "2025-08-22T11:31:47",
                                 "cargo": "AUXILIAR DE MECANICO MONTADOR",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
                                 "localDeTrabalho": "Geral (Estabelecimento interno)",
                                 "matricula": "11",
-                                "rescisao": "2026-01-21T08:16:12",
+                                "rescisao": "2026-01-21T11:31:47",
                                 "situacaoDoTrabalhador": "Desligado"
                             }
                         }
                     ],
                     "cpf": "099.354.706-01",
-                    "dataNascimento": "1989-06-09T08:16:12",
+                    "dataNascimento": "1989-06-09T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "EDUARDO CAMPOS MONTEIRO",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -79,7 +94,7 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2025-11-14T08:16:12",
+                                "admissao": "2025-11-14T11:31:47",
                                 "cargo": "SERRALHEIRO",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
@@ -91,7 +106,12 @@
                         }
                     ],
                     "cpf": "122.492.266-28",
-                    "dataNascimento": "1993-11-04T08:16:12",
+                    "dataNascimento": "1993-11-04T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "JEAN AGUILAR CALIXTO",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -102,19 +122,24 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2024-04-05T08:16:12",
+                                "admissao": "2024-04-05T11:31:47",
                                 "cargo": "MECÂNICO DE MANUTENÇÃO",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
                                 "localDeTrabalho": "Geral (Estabelecimento interno)",
                                 "matricula": "2",
-                                "rescisao": "2025-08-01T08:16:12",
+                                "rescisao": "2025-08-01T11:31:47",
                                 "situacaoDoTrabalhador": "Desligado"
                             }
                         }
                     ],
                     "cpf": "080.456.376-41",
-                    "dataNascimento": "1987-08-07T08:16:12",
+                    "dataNascimento": "1987-08-07T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "EMERSON DOUGLAS DA SILVA",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -125,19 +150,24 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2024-04-05T08:16:12",
+                                "admissao": "2024-04-05T11:31:47",
                                 "cargo": "MECÂNICO DE MANUTENÇÃO INDUSTRIAL",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
                                 "localDeTrabalho": "Geral (Estabelecimento interno)",
                                 "matricula": "3",
-                                "rescisao": "2025-08-01T08:16:12",
+                                "rescisao": "2025-08-01T11:31:47",
                                 "situacaoDoTrabalhador": "Desligado"
                             }
                         }
                     ],
                     "cpf": "064.611.946-06",
-                    "dataNascimento": "1985-02-18T08:16:12",
+                    "dataNascimento": "1985-02-18T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "ROMARIO VITOR MARCELINO",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -148,19 +178,24 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2024-04-06T08:16:12",
+                                "admissao": "2024-04-06T11:31:47",
                                 "cargo": "MECÂNICO DE MANUTENÇÃO INDUSTRIAL",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
                                 "localDeTrabalho": "Geral (Estabelecimento interno)",
                                 "matricula": "4",
-                                "rescisao": "2025-08-01T08:16:12",
+                                "rescisao": "2025-08-01T11:31:47",
                                 "situacaoDoTrabalhador": "Desligado"
                             }
                         }
                     ],
                     "cpf": "297.368.128-63",
-                    "dataNascimento": "1981-05-20T08:16:12",
+                    "dataNascimento": "1981-05-20T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "JEAN ANDRADE SILVA",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -171,19 +206,24 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2024-04-06T08:16:12",
+                                "admissao": "2024-04-06T11:31:47",
                                 "cargo": "MECÂNICO DE MANUTENÇÃO",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
                                 "localDeTrabalho": "Geral (Estabelecimento interno)",
                                 "matricula": "5",
-                                "rescisao": "2025-08-01T08:16:12",
+                                "rescisao": "2025-08-01T11:31:47",
                                 "situacaoDoTrabalhador": "Desligado"
                             }
                         }
                     ],
                     "cpf": "048.016.056-21",
-                    "dataNascimento": "1980-07-26T08:16:12",
+                    "dataNascimento": "1980-07-26T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "CLAUDINEI LOPES BATISTA",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -194,19 +234,24 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2024-04-10T08:16:12",
+                                "admissao": "2024-04-10T11:31:47",
                                 "cargo": "MECÂNICO DE MANUTENÇÃO",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
                                 "localDeTrabalho": "Geral (Estabelecimento interno)",
                                 "matricula": "6",
-                                "rescisao": "2025-08-01T08:16:12",
+                                "rescisao": "2025-08-01T11:31:47",
                                 "situacaoDoTrabalhador": "Desligado"
                             }
                         }
                     ],
                     "cpf": "009.941.416-37",
-                    "dataNascimento": "1975-04-06T08:16:12",
+                    "dataNascimento": "1975-04-06T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "SIDNEI VITOR EUGENIO",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -217,19 +262,24 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2024-04-24T08:16:12",
+                                "admissao": "2024-04-24T11:31:47",
                                 "cargo": "MECÂNICO DE MANUTENÇÃO",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
                                 "localDeTrabalho": "Geral (Estabelecimento interno)",
                                 "matricula": "7",
-                                "rescisao": "2025-03-11T08:16:12",
+                                "rescisao": "2025-03-11T11:31:47",
                                 "situacaoDoTrabalhador": "Desligado"
                             }
                         }
                     ],
                     "cpf": "002.817.396-17",
-                    "dataNascimento": "1977-07-27T08:16:12",
+                    "dataNascimento": "1977-07-27T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "OTACILIO DONIZETI EUGENIO",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -240,19 +290,24 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2024-06-08T08:16:12",
+                                "admissao": "2024-06-08T11:31:47",
                                 "cargo": "MECANICO MONTADOR",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
                                 "localDeTrabalho": "Geral (Estabelecimento interno)",
                                 "matricula": "8",
-                                "rescisao": "2025-08-01T08:16:12",
+                                "rescisao": "2025-08-01T11:31:47",
                                 "situacaoDoTrabalhador": "Desligado"
                             }
                         }
                     ],
                     "cpf": "097.278.496-95",
-                    "dataNascimento": "1990-01-01T08:16:12",
+                    "dataNascimento": "1990-01-01T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "ROBSON DE JESUS FERREIRA",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -263,19 +318,24 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2025-02-06T08:16:12",
+                                "admissao": "2025-02-06T11:31:47",
                                 "cargo": "SERRALHEIRO",
                                 "categoria": 101,
                                 "jornada": "Jornada Importada do e-Social",
                                 "localDeTrabalho": "Geral (Estabelecimento interno)",
                                 "matricula": "9",
-                                "rescisao": "2025-11-01T08:16:12",
+                                "rescisao": "2025-11-01T11:31:47",
                                 "situacaoDoTrabalhador": "Desligado"
                             }
                         }
                     ],
                     "cpf": "053.922.026-40",
-                    "dataNascimento": "1981-09-13T08:16:12",
+                    "dataNascimento": "1981-09-13T11:31:47",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "RENATO BENETOLO",
                     "pis": "           ",
                     "sexo": "Masculino"
@@ -283,5 +343,5 @@
             }
         ]
     },
-    "_req_uuid": "f1539ba0-6ef4-11f1-ae13-19f7ef8bfacd"
+    "_req_uuid": "be5e56f0-045d-11f2-be28-c38da8f2aad4"
 }

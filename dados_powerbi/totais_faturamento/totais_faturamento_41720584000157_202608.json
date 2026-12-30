@@ -1,0 +1,17 @@
+{
+    "code": "200",
+    "result": {
+        "totais": [
+            {
+                "competencia": "08/2026",
+                "modelo": "NF-e",
+                "quantidade": 31,
+                "situacao": "Emitido",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Entrada",
+                "valorTotal": 27093.07
+            }
+        ]
+    },
+    "_req_uuid": "ace1acc0-045c-11f2-98ca-dfc9d0289501"
+}

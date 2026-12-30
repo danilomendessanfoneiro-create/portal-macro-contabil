@@ -10,7 +10,7 @@
                     "contratos": [
                         {
                             "contrato": {
-                                "admissao": "2026-03-01T08:15:48",
+                                "admissao": "2026-03-01T11:30:51",
                                 "cargo": "DIRETOR",
                                 "categoria": 722,
                                 "jornada": "",
@@ -22,7 +22,12 @@
                         }
                     ],
                     "cpf": "116.982.776-44",
-                    "dataNascimento": "1992-02-28T08:15:48",
+                    "dataNascimento": "1992-02-28T11:30:51",
+                    "filiacao1": "",
+                    "filiacao1vinculo": "",
+                    "filiacao2": "",
+                    "filiacao2vinculo": "",
+                    "multiplosVinculos": {},
                     "nomeCompleto": "ANNE CAROLINE DE LIMA CLAUDIANO NERY",
                     "pis": "           ",
                     "sexo": "Feminino"
@@ -30,5 +35,5 @@
             }
         ]
     },
-    "_req_uuid": "e2d6f590-6ef4-11f1-858c-259637c4c7dc"
+    "_req_uuid": "9d269dd0-045d-11f2-92fc-017a5ad73946"
 }

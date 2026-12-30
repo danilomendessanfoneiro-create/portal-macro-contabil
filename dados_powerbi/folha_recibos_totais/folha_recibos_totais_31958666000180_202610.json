@@ -1,0 +1,49 @@
+{
+    "code": "200",
+    "result": {
+        "recibos": [
+            {
+                "baseFGTS": 0,
+                "baseINSS": 1621,
+                "baseINSSPatronal": 1621,
+                "baseIRPF": 1621,
+                "cpf": "092.097.146-60",
+                "dataPagamento": "30/10/2026",
+                "INSSSegurado": 178.31,
+                "matricula": "1",
+                "multiploVinculo": "Não",
+                "nome": "GILSON DA SILVA",
+                "tipoRecibo": "Pró-laborista",
+                "totalDescontos": 178.31,
+                "totalInformativos": 0,
+                "totalLiquido": 1442.69,
+                "totalProventos": 1621,
+                "valorFGTS": 0,
+                "valorIRPF": 0
+            },
+            {
+                "baseFGTS": 2303.23,
+                "baseINSS": 2303.23,
+                "baseINSSPatronal": 2303.23,
+                "baseIRPF": 2303.23,
+                "cpf": "038.616.416-90",
+                "dataPagamento": "30/10/2026",
+                "INSSSegurado": 173.97,
+                "matricula": "15",
+                "multiploVinculo": "Não",
+                "nome": "JURENY APARECIDO DA SILVA",
+                "tipoRecibo": "Desligamento",
+                "totalDescontos": 1973.97,
+                "totalInformativos": 0,
+                "totalLiquido": 1129.26,
+                "totalProventos": 3103.23,
+                "valorFGTS": 184.25,
+                "valorIRPF": 0
+            }
+        ],
+        "status": "Fechado",
+        "tipoFolha": "Mensal",
+        "valorTotal": 3108.48
+    },
+    "_req_uuid": "c8d77620-045d-11f2-9c15-1164c1903a19"
+}

@@ -1,0 +1,7 @@
+{
+    "code": "200",
+    "result": {
+        "erro": "Para gerar as alíquotas da competência 09/2026 é necessário que a competência 08/2026 esteja finalizada."
+    },
+    "_req_uuid": "ef86d500-045c-11f2-9e25-057c260bb7c2"
+}

@@ -1,0 +1,71 @@
+{
+    "code": "200",
+    "result": {
+        "totais": [
+            {
+                "competencia": "10/2026",
+                "modelo": "NF-e",
+                "quantidade": 10,
+                "situacao": "Emitido",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Entrada",
+                "valorTotal": 7933.93
+            },
+            {
+                "competencia": "10/2026",
+                "modelo": "NFS-e",
+                "quantidade": 3,
+                "situacao": "Emitido",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Tomado",
+                "valorTotal": 13824.5
+            },
+            {
+                "competencia": "10/2026",
+                "modelo": "NFS-e",
+                "quantidade": 2,
+                "situacao": "Cancelado",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "valorTotal": 56701.3
+            },
+            {
+                "competencia": "10/2026",
+                "modelo": "NFS-e",
+                "quantidade": 9,
+                "situacao": "Emitido",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "valorTotal": 137851.3
+            },
+            {
+                "competencia": "10/2026",
+                "modelo": "NFS-e Nacional",
+                "quantidade": 2,
+                "situacao": "Emitido",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Tomado",
+                "valorTotal": 9000
+            },
+            {
+                "competencia": "10/2026",
+                "modelo": "NFS-e Nacional",
+                "quantidade": 1,
+                "situacao": "Cancelado",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "valorTotal": 13200
+            },
+            {
+                "competencia": "10/2026",
+                "modelo": "NFS-e Nacional",
+                "quantidade": 2,
+                "situacao": "Emitido",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "valorTotal": 32800
+            }
+        ]
+    },
+    "_req_uuid": "97889640-045c-11f2-844b-6195110414ef"
+}

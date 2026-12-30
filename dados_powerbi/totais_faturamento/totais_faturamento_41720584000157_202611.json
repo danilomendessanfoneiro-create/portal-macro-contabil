@@ -1,0 +1,35 @@
+{
+    "code": "200",
+    "result": {
+        "totais": [
+            {
+                "competencia": "11/2026",
+                "modelo": "NF-e",
+                "quantidade": 30,
+                "situacao": "Emitido",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Entrada",
+                "valorTotal": 26746.4
+            },
+            {
+                "competencia": "11/2026",
+                "modelo": "NFC-e",
+                "quantidade": 1231,
+                "situacao": "Emitido",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Saída",
+                "valorTotal": 22725.02
+            },
+            {
+                "competencia": "11/2026",
+                "modelo": "NFS-e Nacional",
+                "quantidade": 1,
+                "situacao": "Emitido",
+                "tipoEmissao": "Terceiros",
+                "tipoMovimento": "Tomado",
+                "valorTotal": 60
+            }
+        ]
+    },
+    "_req_uuid": "d91103e0-045c-11f2-9d47-95d97e4a0e47"
+}

@@ -1,0 +1,18 @@
+{
+    "code": "200",
+    "result": {
+        "cidade": "VARGINHA (MG)",
+        "documento": "50.388.048/0001-97",
+        "estado": "MG",
+        "prefeituraHabilitado": "Sim",
+        "qtdEntradaTomado": 2,
+        "qtdSaidaPrestado": 2,
+        "razao": "TH MAXIMO REPRESENTACOES LTDA",
+        "regimeApuracao": "Regime de Competência",
+        "regimeTributario": "Regime Normal - Lucro Presumido",
+        "statusApuracao": "Andamento",
+        "valorEntradaTomado": 46.56,
+        "valorSaidaPrestado": 4559.16
+    },
+    "_req_uuid": "22704780-045d-11f2-844b-6195110414ef"
+}

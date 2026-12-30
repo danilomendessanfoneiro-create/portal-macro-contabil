@@ -1,0 +1,82 @@
+{
+    "code": "200",
+    "result": {
+        "documentos": [
+            {
+                "alerta": false,
+                "alterado": false,
+                "chaveAcesso": "",
+                "cidadeIncidencia": "VARGINHA (MG)",
+                "cidadePrestacao": "VARGINHA (MG)",
+                "codigoModelo": "NN",
+                "competencia": "11/2026",
+                "dataEmissao": "18/11/2026",
+                "dataEscrituracao": "18/11/2026",
+                "dataRecebimento": "  /  /    ",
+                "documentoClienteFornecedor": "36.850.237/0001-09",
+                "erro": false,
+                "finalidade": "",
+                "idNf": 7297330234,
+                "impostosApurados": [
+                    {
+                        "imposto": "MEI",
+                        "valor": 0
+                    }
+                ],
+                "informacoesAdicionais": "",
+                "itens": [
+                    {
+                        "codigoServico": "1.07",
+                        "cofinsAliquota": 0,
+                        "cofinsRetencao": false,
+                        "cofinsValor": 0,
+                        "csllAliquota": 0,
+                        "csllRetencao": false,
+                        "csllValor": 0,
+                        "descricaoServico": "Manutenção do sistema TMB",
+                        "inssAliquota": 0,
+                        "inssRetencao": false,
+                        "inssValor": 0,
+                        "irrfAliquota": 0,
+                        "irrfRetencao": false,
+                        "irrfValor": 0,
+                        "issAliquota": 0,
+                        "issRetencao": false,
+                        "issValor": 0,
+                        "nomeServico": "Suporte técnico em informática",
+                        "pisAliquota": 0,
+                        "pisRetencao": false,
+                        "pisValor": 0,
+                        "valorItem": 1200
+                    }
+                ],
+                "modalidade": "",
+                "modelo": "NFS-e Nacional",
+                "municipioDestino": "(  )",
+                "municipioOrigem": "(  )",
+                "numero": "92",
+                "origem": "Portal NFS-e Nacional (auto)",
+                "razaoSocialClienteFornecedor": "EXPRESSO TMB LTDA",
+                "serie": "",
+                "situacaoApuracao": "Documento Apurado",
+                "situacaoDocumento": "Emitido",
+                "tipoDetalhamento": "SERV",
+                "tipoEmissao": "Própria",
+                "tipoMovimento": "Prestado",
+                "tipoPagamento": "",
+                "ufDestino": "MG",
+                "valorAcrescimo": 0,
+                "valorDesconto": 0,
+                "valorFCPST": 0,
+                "valorFrete": 0,
+                "valorICMSDesonerado": 0,
+                "valorIPI": 0,
+                "valorOutrasDespesas": 0,
+                "valorSeguro": 0,
+                "valorST": 0,
+                "valorTotal": 1200
+            }
+        ]
+    },
+    "_req_uuid": "7524aea0-045b-11f2-a825-df312ceddc42"
+}
