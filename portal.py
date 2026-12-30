@@ -99,39 +99,80 @@ def carregar_dados(cnpj, comp):
     df_a = ler_pasta(os.path.join(pasta, "resumo_apuracao", f"*{cnpj}_{comp}.json"))
     df_t = ler_pasta(os.path.join(pasta, "totais_faturamento", f"*{cnpj}_{comp}.json"))
 
-    vals = {"fat":0,"ent":0,"fgts":0,"inss":0,"sn":0,"f_liq":0,"f_tot":0}
+    vals = {"fat": 0.0, "ent": 0.0, "fgts": 0.0, "inss": 0.0, "sn": 0.0, "f_liq": 0.0, "f_tot": 0.0}
 
     if not df_f.empty and "tipoMovimento" in df_f.columns:
-        df_f["valorTotal"] = pd.to_numeric(df_f.get("valorTotal",0), errors="coerce").fillna(0)
-        vals["fat"] = df_f[df_f["tipoMovimento"].isin(["Prestado","Saída"])]["valorTotal"].sum()
-        vals["ent"] = df_f[df_f["tipoMovimento"].isin(["Entrada","Tomado"])]["valorTotal"].sum()
+        df_f["valorTotal"] = pd.to_numeric(df_f.get("valorTotal", 0), errors="coerce").fillna(0)
+        vals["fat"] = float(df_f[df_f["tipoMovimento"].isin(["Prestado", "Saída"])]["valorTotal"].sum())
+        vals["ent"] = float(df_f[df_f["tipoMovimento"].isin(["Entrada", "Tomado"])]["valorTotal"].sum())
 
     if vals["fat"] == 0 and not df_t.empty:
-        df_t["valorTotal"] = pd.to_numeric(df_t.get("valorTotal",0), errors="coerce").fillna(0)
+        df_t["valorTotal"] = pd.to_numeric(df_t.get("valorTotal", 0), errors="coerce").fillna(0)
         if "situacao" in df_t.columns:
             df_t = df_t[df_t["situacao"] == "Emitido"]
         if "tipoMovimento" in df_t.columns:
-            vals["fat"] = df_t[df_t["tipoMovimento"].isin(["Prestado","Saída"])]["valorTotal"].sum()
-            vals["ent"] = df_t[df_t["tipoMovimento"].isin(["Entrada","Tomado"])]["valorTotal"].sum()
+            vals["fat"] = float(df_t[df_t["tipoMovimento"].isin(["Prestado", "Saída"])]["valorTotal"].sum())
+            vals["ent"] = float(df_t[df_t["tipoMovimento"].isin(["Entrada", "Tomado"])]["valorTotal"].sum())
 
     if not df_d.empty:
-        vals["f_liq"] = pd.to_numeric(df_d.get("totalLiquido",0), errors="coerce").fillna(0).sum()
-        vals["fgts"] = pd.to_numeric(df_d.get("valorFGTS",0), errors="coerce").fillna(0).sum()
-        vals["inss"] = pd.to_numeric(df_d.get("INSSSegurado",0), errors="coerce").fillna(0).sum()
-        vals["f_tot"] = pd.to_numeric(df_d.get("totalProventos",0), errors="coerce").fillna(0).sum()
+        vals["f_liq"] = float(pd.to_numeric(df_d.get("totalLiquido", 0), errors="coerce").fillna(0).sum())
+        vals["fgts"] = float(pd.to_numeric(df_d.get("valorFGTS", 0), errors="coerce").fillna(0).sum())
+        vals["inss"] = float(pd.to_numeric(df_d.get("INSSSegurado", 0), errors="coerce").fillna(0).sum())
+        vals["f_tot"] = float(pd.to_numeric(df_d.get("totalProventos", 0), errors="coerce").fillna(0).sum())
 
     if not df_a.empty:
         try:
-            vals["sn"] = df_a.iloc[0].get("TOTAL_APURADO",0)
-        except:
-            vals["sn"] = 0
+            vals["sn"] = float(pd.to_numeric(df_a.get("TOTAL_APURADO", 0), errors="coerce").fillna(0).sum())
+        except Exception:
+            vals["sn"] = 0.0
 
-    vals["res"] = vals["fat"] - (vals["ent"] + vals["f_liq"] + vals["inss"] + vals["fgts"])
+    # Resultado agora subtrai o Simples Nacional (sn)
+    vals["res"] = vals["fat"] - (vals["ent"] + vals["f_liq"] + vals["inss"] + vals["fgts"] + vals["sn"])
     vals["al_fgts"] = vals["fgts"] / vals["f_tot"] if vals["f_tot"] > 0 else 0
     vals["al_inss"] = vals["inss"] / vals["f_tot"] if vals["f_tot"] > 0 else 0
     vals["al_sn"] = vals["sn"] / vals["fat"] if vals["fat"] > 0 else 0
 
     return vals, df_f, df_d
+
+
+def carregar_dados_anuais(cnpj, comps):
+    totais = {"fat": 0.0, "ent": 0.0, "fgts": 0.0, "inss": 0.0, "sn": 0.0, "f_liq": 0.0, "f_tot": 0.0, "res": 0.0}
+    dfs_f = []
+    dfs_d = []
+    linhas_mensais = []
+
+    for c in comps:
+        v, df_f_m, df_d_m = carregar_dados(cnpj, c)
+        for k in ["fat", "ent", "fgts", "inss", "sn", "f_liq", "f_tot", "res"]:
+            totais[k] += v[k]
+
+        if not df_f_m.empty:
+            dfs_f.append(df_f_m)
+        if not df_d_m.empty:
+            dfs_d.append(df_d_m)
+
+        linhas_mensais.append({
+            "Competência": comp_br(c),
+            "Faturamento": v["fat"],
+            "Entradas": v["ent"],
+            "Folha Líquida": v["f_liq"],
+            "FGTS": v["fgts"],
+            "INSS": v["inss"],
+            "Simples Nacional": v["sn"],
+            "Folha Total": v["f_tot"],
+            "Resultado": v["res"]
+        })
+
+    totais["al_fgts"] = totais["fgts"] / totais["f_tot"] if totais["f_tot"] > 0 else 0
+    totais["al_inss"] = totais["inss"] / totais["f_tot"] if totais["f_tot"] > 0 else 0
+    totais["al_sn"] = totais["sn"] / totais["fat"] if totais["fat"] > 0 else 0
+
+    df_f_anual = pd.concat(dfs_f, ignore_index=True) if dfs_f else pd.DataFrame()
+    df_d_anual = pd.concat(dfs_d, ignore_index=True) if dfs_d else pd.DataFrame()
+    df_evolucao = pd.DataFrame(linhas_mensais)
+
+    return totais, df_f_anual, df_d_anual, df_evolucao
+
 
 # ---------------- LOGIN ----------------
 
@@ -160,146 +201,241 @@ with st.sidebar:
     st.title("Macro Contábil")
     st.write(f"Bem-vindo **{user['nome']}**")
     comps = ["202601","202602","202603","202604","202605","202606","202607","202608","202609","202610","202611","202612"]
-    comp = st.selectbox("Competência", comps, format_func=lambda x: comp_br(x))
+    comp = st.selectbox("Competência (Aba Mensal)", comps, format_func=lambda x: comp_br(x))
     if st.button("Sair"):
         st.session_state.auth = False
         st.rerun()
 
-dados, df_f, df_d = carregar_dados(user["cnpj"], comp)
-
 st.title(user["nome"])
-st.subheader("Análise Contábil Preliminar")
 
-# ---------------- MÉTRICAS ----------------
+aba_mensal, aba_anual = st.tabs(["📅 Resultado Mensal", "📊 Resultado Anual (2026)"])
 
-c1,c2,c3,c4 = st.columns(4)
-c1.metric("Faturamento", format_br(dados["fat"]))
-c2.metric("Entradas", format_br(dados["ent"]))
-c3.metric("Folha Líquida", format_br(dados["f_liq"]))
-c4.metric("Resultado", format_br(dados["res"]))
+# ---------------- ABA 1: MENSAL ----------------
+with aba_mensal:
+    dados, df_f, df_d = carregar_dados(user["cnpj"], comp)
 
-c1,c2,c3,c4 = st.columns(4)
-c1.metric("FGTS", format_br(dados["fgts"]), format_pct(dados["al_fgts"]))
-c2.metric("INSS", format_br(dados["inss"]), format_pct(dados["al_inss"]))
-c3.metric("Simples Nacional", format_br(dados["sn"]), format_pct(dados["al_sn"]))
-c4.metric("Folha Total", format_br(dados["f_tot"]))
+    st.subheader(f"Análise Contábil Preliminar — {comp_br(comp)}")
 
-st.divider()
+    # MÉTRICAS
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Faturamento", format_br(dados["fat"]))
+    c2.metric("Entradas", format_br(dados["ent"]))
+    c3.metric("Folha Líquida", format_br(dados["f_liq"]))
+    c4.metric("Resultado", format_br(dados["res"]))
 
-# ---------------- CUSTOS ----------------
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("FGTS", format_br(dados["fgts"]), format_pct(dados["al_fgts"]))
+    c2.metric("INSS", format_br(dados["inss"]), format_pct(dados["al_inss"]))
+    c3.metric("Simples Nacional", format_br(dados["sn"]), format_pct(dados["al_sn"]))
+    c4.metric("Folha Total", format_br(dados["f_tot"]))
 
-st.subheader("Composição de Custos")
-custos = pd.DataFrame({
-    "Categoria":["Compras","Folha","Impostos"],
-    "Valor":[dados["ent"],dados["f_tot"],dados["sn"]]
-})
-custos["valor_fmt"] = custos["Valor"].apply(format_br)
-fig = px.pie(custos, values="Valor", names="Categoria", hole=0.45)
-fig.update_traces(text=custos["valor_fmt"], textposition="inside")
-fig.update_layout(plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)", font_color="white", height=420)
-st.plotly_chart(fig, use_container_width=True)
+    st.divider()
 
-st.divider()
+    # CUSTOS
+    st.subheader("Composição de Custos")
+    custos = pd.DataFrame({
+        "Categoria": ["Compras", "Folha", "Impostos"],
+        "Valor": [dados["ent"], dados["f_tot"], dados["sn"]]
+    })
+    custos["valor_fmt"] = custos["Valor"].apply(format_br)
+    fig = px.pie(custos, values="Valor", names="Categoria", hole=0.45)
+    fig.update_traces(text=custos["valor_fmt"], textposition="inside")
+    fig.update_layout(plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)", font_color="white", height=420)
+    st.plotly_chart(fig, use_container_width=True, key="pie_mensal")
 
-# ---------------- FORNECEDORES E CLIENTES ----------------
+    st.divider()
 
-col1, col2 = st.columns([1.3, 1])
+    # FORNECEDORES E CLIENTES
+    col1, col2 = st.columns([1.3, 1])
 
-with col1:
-    st.subheader("Maiores Fornecedores")
-    if not df_f.empty:
-        df_forn = df_f[df_f["tipoMovimento"].isin(["Entrada","Tomado"])]
-        df_forn = df_forn.sort_values("valorTotal", ascending=False)
+    with col1:
+        st.subheader("Maiores Fornecedores")
+        if not df_f.empty and "tipoMovimento" in df_f.columns:
+            df_forn = df_f[df_f["tipoMovimento"].isin(["Entrada", "Tomado"])]
+            df_forn = df_forn.sort_values("valorTotal", ascending=False)
 
-        for _, row in df_forn.iterrows():
-            fornecedor = row.get("razaoSocialClienteFornecedor", "Fornecedor")
-            valor_nf = row.get("valorTotal", 0)
-            nf = row.get("numero", "")
+            for _, row in df_forn.iterrows():
+                fornecedor = row.get("razaoSocialClienteFornecedor", "Fornecedor")
+                valor_nf = row.get("valorTotal", 0)
+                nf = row.get("numero", "")
 
-            with st.expander(f"📄 NF {nf} | {fornecedor} | {format_br(valor_nf)}"):
-                if "itens" in row and isinstance(row["itens"], list):
-                    df_itens = pd.DataFrame(row["itens"])
-                    
-                    if not df_itens.empty:
-                        df_itens.columns = [c.split(".")[-1] for c in df_itens.columns]
-
-                        # --- BUSCA INTELIGENTE DE COLUNAS (ATUALIZADO PARA SERVIÇOS) ---
-                        # 1. Busca Descrição
-                        for c_desc in ["descricao", "xProd", "nome", "item", "servico", "descricaoProduto", "descricaoServico", "nomeServico"]:
-                            if c_desc in df_itens.columns:
-                                df_itens = df_itens.rename(columns={c_desc: "DESC_FINAL"})
-                                break
+                with st.expander(f"📄 NF {nf} | {fornecedor} | {format_br(valor_nf)}"):
+                    if "itens" in row and isinstance(row["itens"], list):
+                        df_itens = pd.DataFrame(row["itens"])
                         
-                        # 2. Busca Quantidade
-                        for c_qtd in ["quantidade", "qCom", "qtd", "unidades"]:
-                            if c_qtd in df_itens.columns:
-                                df_itens = df_itens.rename(columns={c_qtd: "QTD_FINAL"})
-                                break
+                        if not df_itens.empty:
+                            df_itens.columns = [c.split(".")[-1] for c in df_itens.columns]
 
-                        # 3. Busca Valor Unitário
-                        for c_uni in ["valorUnitario", "vUnCom", "precoUnitario", "valor_unitario"]:
-                            if c_uni in df_itens.columns:
-                                df_itens = df_itens.rename(columns={c_uni: "VLR_UNIT_FINAL"})
-                                break
+                            # --- BUSCA INTELIGENTE DE COLUNAS (ATUALIZADO PARA SERVIÇOS) ---
+                            for c_desc in ["descricao", "xProd", "nome", "item", "servico", "descricaoProduto", "descricaoServico", "nomeServico"]:
+                                if c_desc in df_itens.columns:
+                                    df_itens = df_itens.rename(columns={c_desc: "DESC_FINAL"})
+                                    break
+                            
+                            for c_qtd in ["quantidade", "qCom", "qtd", "unidades"]:
+                                if c_qtd in df_itens.columns:
+                                    df_itens = df_itens.rename(columns={c_qtd: "QTD_FINAL"})
+                                    break
 
-                        # 4. Busca Valor Total
-                        for c_tot in ["valorTotal", "vProd", "valor_total", "totalItem", "valorItem"]:
-                            if c_tot in df_itens.columns:
-                                df_itens = df_itens.rename(columns={c_tot: "VLR_TOT_FINAL"})
-                                break
+                            for c_uni in ["valorUnitario", "vUnCom", "precoUnitario", "valor_unitario"]:
+                                if c_uni in df_itens.columns:
+                                    df_itens = df_itens.rename(columns={c_uni: "VLR_UNIT_FINAL"})
+                                    break
 
-                        # Mapeamento Final para Exibição
-                        mapeamento = {
-                            "DESC_FINAL": "Descrição",
-                            "QTD_FINAL": "Qtd",
-                            "VLR_UNIT_FINAL": "Vlr. Unitário",
-                            "VLR_TOT_FINAL": "Vlr. Total"
-                        }
+                            for c_tot in ["valorTotal", "vProd", "valor_total", "totalItem", "valorItem"]:
+                                if c_tot in df_itens.columns:
+                                    df_itens = df_itens.rename(columns={c_tot: "VLR_TOT_FINAL"})
+                                    break
 
-                        cols_finais = [c for c in mapeamento.keys() if c in df_itens.columns]
-                        df_exibir = df_itens[cols_finais].copy()
-                        df_exibir.rename(columns=mapeamento, inplace=True)
+                            mapeamento = {
+                                "DESC_FINAL": "Descrição",
+                                "QTD_FINAL": "Qtd",
+                                "VLR_UNIT_FINAL": "Vlr. Unitário",
+                                "VLR_TOT_FINAL": "Vlr. Total"
+                            }
 
-                        st.dataframe(df_exibir, use_container_width=True, hide_index=True)
-                    else:
-                        st.info("Itens não detalhados nesta nota.")
+                            cols_finais = [c for c in mapeamento.keys() if c in df_itens.columns]
+                            df_exibir = df_itens[cols_finais].copy()
+                            df_exibir.rename(columns=mapeamento, inplace=True)
 
-with col2:
-    st.subheader("Maiores Clientes")
-    if not df_f.empty and "razaoSocialClienteFornecedor" in df_f.columns:
-        df_cli = df_f[df_f["tipoMovimento"].isin(["Prestado","Saída"])]
-        top_cli = df_cli.groupby("razaoSocialClienteFornecedor")["valorTotal"].sum().reset_index()
-        top_cli = top_cli.sort_values("valorTotal").tail(8)
+                            st.dataframe(df_exibir, use_container_width=True, hide_index=True)
+                        else:
+                            st.info("Itens não detalhados nesta nota.")
 
-        fig = px.bar(top_cli, x="valorTotal", y="razaoSocialClienteFornecedor", orientation="h",
-                     text=top_cli["valorTotal"].apply(format_br), color_discrete_sequence=[colors["accent"]])
-        fig.update_layout(plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)", font_color="white", height=400)
-        st.plotly_chart(fig, use_container_width=True)
+    with col2:
+        st.subheader("Maiores Clientes")
+        if not df_f.empty and "razaoSocialClienteFornecedor" in df_f.columns:
+            df_cli = df_f[df_f["tipoMovimento"].isin(["Prestado", "Saída"])]
+            top_cli = df_cli.groupby("razaoSocialClienteFornecedor")["valorTotal"].sum().reset_index()
+            top_cli = top_cli.sort_values("valorTotal").tail(8)
 
-st.divider()
+            fig = px.bar(top_cli, x="valorTotal", y="razaoSocialClienteFornecedor", orientation="h",
+                         text=top_cli["valorTotal"].apply(format_br), color_discrete_sequence=[colors["accent"]])
+            fig.update_layout(plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)", font_color="white", height=400)
+            st.plotly_chart(fig, use_container_width=True, key="bar_cli_mensal")
 
-# ---------------- FOLHA ----------------
+    st.divider()
 
-st.subheader("Folha de Pagamento")
-if not df_d.empty:
-    nome_col = "nome" if "nome" in df_d.columns else "nomeTrabalhador"
-    cols_folha = [nome_col, "tipoRecibo", "totalProventos", "totalLiquido"]
-    cols_existentes = [c for c in cols_folha if c in df_d.columns]
-    df_view = df_d[cols_existentes].copy()
-    
-    mapeamento_folha = {
-        nome_col: "Nome",
-        "tipoRecibo": "Função/Recibo",
-        "totalProventos": "Salário Bruto",
-        "totalLiquido": "Salário Líquido"
-    }
-    df_view.rename(columns=mapeamento_folha, inplace=True)
+    # FOLHA
+    st.subheader("Folha de Pagamento")
+    if not df_d.empty:
+        nome_col = "nome" if "nome" in df_d.columns else "nomeTrabalhador"
+        cols_folha = [nome_col, "tipoRecibo", "totalProventos", "totalLiquido"]
+        cols_existentes = [c for c in cols_folha if c in df_d.columns]
+        df_view = df_d[cols_existentes].copy()
+        
+        mapeamento_folha = {
+            nome_col: "Nome",
+            "tipoRecibo": "Função/Recibo",
+            "totalProventos": "Salário Bruto",
+            "totalLiquido": "Salário Líquido"
+        }
+        df_view.rename(columns=mapeamento_folha, inplace=True)
 
-    st.dataframe(
-        df_view.style.format({
-            "Salário Bruto": format_br,
-            "Salário Líquido": format_br
-        }),
-        use_container_width=True,
-        hide_index=True
-    )
+        st.dataframe(
+            df_view.style.format({
+                "Salário Bruto": format_br,
+                "Salário Líquido": format_br
+            }),
+            use_container_width=True,
+            hide_index=True
+        )
+
+# ---------------- ABA 2: ANUAL ----------------
+with aba_anual:
+    dados_anual, df_f_anual, df_d_anual, df_evolucao = carregar_dados_anuais(user["cnpj"], comps)
+
+    st.subheader("Consolidado Anual — 2026")
+
+    # MÉTRICAS ANUAIS
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Faturamento Anual", format_br(dados_anual["fat"]))
+    c2.metric("Entradas Anuais", format_br(dados_anual["ent"]))
+    c3.metric("Folha Líquida Anual", format_br(dados_anual["f_liq"]))
+    c4.metric("Resultado Anual", format_br(dados_anual["res"]))
+
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("FGTS Anual", format_br(dados_anual["fgts"]), format_pct(dados_anual["al_fgts"]))
+    c2.metric("INSS Anual", format_br(dados_anual["inss"]), format_pct(dados_anual["al_inss"]))
+    c3.metric("Simples Nacional Anual", format_br(dados_anual["sn"]), format_pct(dados_anual["al_sn"]))
+    c4.metric("Folha Total Anual", format_br(dados_anual["f_tot"]))
+
+    st.divider()
+
+    # EVOLUÇÃO MENSAL
+    st.subheader("Evolução Mensal (Faturamento x Resultado)")
+    df_ev_plot = df_evolucao[(df_evolucao["Faturamento"] > 0) | (df_evolucao["Entradas"] > 0) | (df_evolucao["Folha Total"] > 0) | (df_evolucao["Simples Nacional"] > 0)]
+    if not df_ev_plot.empty:
+        fig_ev = px.bar(
+            df_ev_plot,
+            x="Competência",
+            y=["Faturamento", "Resultado"],
+            barmode="group",
+            color_discrete_map={"Faturamento": colors["accent"], "Resultado": "#10b981"}
+        )
+        fig_ev.update_layout(plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)", font_color="white", height=400)
+        st.plotly_chart(fig_ev, use_container_width=True, key="bar_ev_anual")
+
+        with st.expander("📋 Ver Tabela Consolidada Mês a Mês"):
+            st.dataframe(
+                df_evolucao.style.format({
+                    "Faturamento": format_br,
+                    "Entradas": format_br,
+                    "Folha Líquida": format_br,
+                    "FGTS": format_br,
+                    "INSS": format_br,
+                    "Simples Nacional": format_br,
+                    "Folha Total": format_br,
+                    "Resultado": format_br
+                }),
+                use_container_width=True,
+                hide_index=True
+            )
+    else:
+        st.info("Ainda não há dados carregados para os meses de 2026.")
+
+    st.divider()
+
+    # COMPOSIÇÃO DE CUSTOS ANUAL
+    st.subheader("Composição de Custos Anual")
+    custos_anual = pd.DataFrame({
+        "Categoria": ["Compras", "Folha", "Impostos"],
+        "Valor": [dados_anual["ent"], dados_anual["f_tot"], dados_anual["sn"]]
+    })
+    custos_anual["valor_fmt"] = custos_anual["Valor"].apply(format_br)
+    fig_pie_anual = px.pie(custos_anual, values="Valor", names="Categoria", hole=0.45)
+    fig_pie_anual.update_traces(text=custos_anual["valor_fmt"], textposition="inside")
+    fig_pie_anual.update_layout(plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)", font_color="white", height=420)
+    st.plotly_chart(fig_pie_anual, use_container_width=True, key="pie_anual")
+
+    st.divider()
+
+    # MAIORES FORNECEDORES E CLIENTES NO ANO
+    col1, col2 = st.columns(2)
+    with col1:
+        st.subheader("Maiores Fornecedores no Ano")
+        if not df_f_anual.empty and "razaoSocialClienteFornecedor" in df_f_anual.columns and "tipoMovimento" in df_f_anual.columns:
+            df_forn_anual = df_f_anual[df_f_anual["tipoMovimento"].isin(["Entrada", "Tomado"])]
+            top_forn_anual = df_forn_anual.groupby("razaoSocialClienteFornecedor")["valorTotal"].sum().reset_index()
+            top_forn_anual = top_forn_anual.sort_values("valorTotal").tail(10)
+
+            fig_forn_a = px.bar(
+                top_forn_anual, x="valorTotal", y="razaoSocialClienteFornecedor", orientation="h",
+                text=top_forn_anual["valorTotal"].apply(format_br), color_discrete_sequence=[colors["custos"]]
+            )
+            fig_forn_a.update_layout(plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)", font_color="white", height=400)
+            st.plotly_chart(fig_forn_a, use_container_width=True, key="bar_forn_anual")
+
+    with col2:
+        st.subheader("Maiores Clientes no Ano")
+        if not df_f_anual.empty and "razaoSocialClienteFornecedor" in df_f_anual.columns and "tipoMovimento" in df_f_anual.columns:
+            df_cli_anual = df_f_anual[df_f_anual["tipoMovimento"].isin(["Prestado", "Saída"])]
+            top_cli_anual = df_cli_anual.groupby("razaoSocialClienteFornecedor")["valorTotal"].sum().reset_index()
+            top_cli_anual = top_cli_anual.sort_values("valorTotal").tail(10)
+
+            fig_cli_a = px.bar(
+                top_cli_anual, x="valorTotal", y="razaoSocialClienteFornecedor", orientation="h",
+                text=top_cli_anual["valorTotal"].apply(format_br), color_discrete_sequence=[colors["accent"]]
+            )
+            fig_cli_a.update_layout(plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)", font_color="white", height=400)
+            st.plotly_chart(fig_cli_a, use_container_width=True, key="bar_cli_anual")
